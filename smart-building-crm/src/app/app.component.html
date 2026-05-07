@@ -1,0 +1,21 @@
+<div class="app-shell">
+  <aside class="sidebar" [class.open]="sidebarOpen">
+    <h1>Smart Building CRM</h1>
+    <nav>
+      <a *ngFor="let menu of menus" [routerLink]="menu.route" routerLinkActive="active" (click)="sidebarOpen=false">{{ menu.title }}</a>
+    </nav>
+  </aside>
+
+  <div class="content-wrap">
+    <header class="topbar card">
+      <button class="btn btn-secondary mobile-only" (click)="sidebarOpen=!sidebarOpen">☰</button>
+      <div>
+        <strong>Enterprise SaaS CRM</strong>
+      </div>
+      <button class="btn">Notify</button>
+    </header>
+    <main>
+      <router-outlet />
+    </main>
+  </div>
+</div>

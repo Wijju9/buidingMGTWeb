@@ -1,0 +1,21 @@
+:root {
+  --primary: #34626c;
+  --secondary: #839b97;
+  --bg: #cfd3ce;
+  --accent: #c6b497;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Poppins, sans-serif; background: var(--bg); color: #1f2933; }
+h1 { font-size: 32px; } h2 { font-size: 26px; } h3 { font-size: 22px; } h4 { font-size: 18px; } p, td, th { font-size: 14px; }
+.card { background: #fff; border-radius: 18px; box-shadow: 0 4px 16px rgba(0,0,0,.08); padding: 20px; }
+.btn { background: var(--primary); color:#fff; border: 0; border-radius: 12px; padding: 12px 20px; }
+.btn-secondary { background: var(--secondary); }
+input, select { height: 48px; border: 1px solid var(--bg); border-radius: 10px; padding: 10px 16px; }
+
+.screen-shell__header { display:flex; justify-content: space-between; gap: 12px; align-items:center; flex-wrap: wrap; }
+.kpi-grid { display:grid; grid-template-columns: repeat(3, minmax(140px, 1fr)); gap: 12px; margin: 16px 0; }
+.kpi { background:#f8fafb; padding:12px; border-radius:12px; }
+.table-wrap { overflow:auto; }
+table { width:100%; border-collapse: collapse; min-width: 640px; }
+th, td { padding:12px; border-bottom:1px solid #e6e8ea; text-align:left; }
+@media (max-width: 700px) { .kpi-grid { grid-template-columns: 1fr; } }
